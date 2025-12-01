@@ -1,0 +1,120 @@
+/* Background */
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4b3ff0, #101739);
+  font-family: "Inter", sans-serif;
+}
+
+/* Card */
+.todo-card {
+  width: 500px;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  color: #e5e7eb;
+  text-align: left;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #4eff6a;
+  border-radius: 50%;
+}
+
+.todo-card h2 {
+  color: #fff;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Input container */
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  outline: none;
+}
+
+.input-box input::placeholder {
+  color: #b4b4b4;
+}
+
+/* Add button */
+.add-btn {
+  padding: 12px 22px;
+  border-radius: 25px;
+  background: #7a5cff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 0 15px #7a5cff;
+  transition: 0.2s ease;
+}
+
+.add-btn:hover {
+  box-shadow: 0 0 25px #9d83ff;
+}
+
+/* Todo list */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+}
+
+.todo-item span {
+  cursor: pointer;
+  font-size: 16px;
+  color: #f0f0f0;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff3d3d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ff5757;
+}
